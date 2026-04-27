@@ -1,0 +1,30 @@
+.nav{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    background-color: #dee3e3;
+    padding: 2px;
+
+    
+}
+.nav a{
+    color: rgb(89, 11, 199);
+    padding: 14px 20px;
+    text-decoration: none;
+    text-align: right;
+}
+.nav a:hover{
+    background-color: #951cf1;
+    color: rgb(68, 20, 240);
+}
+body{
+    background-color: white;
+}
+.form{
+    padding: 200px;
+    width: 300px;
+    margin: 0 auto;
+    text-align: center;
+     align-items: center ;
+} 
+
+
